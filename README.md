@@ -88,4 +88,22 @@ The **Control Unit** is split into two parts:
 - **Data Memory** – For LW and SW instructions
 - **PC MUX** – Chooses next PC based on branch/jump conditions
 
+## 🚀 Future Scope
+- **Add J-type instruction** (Jump) for full MIPS support.
+- **Implement pipelined architecture** to improve performance.
+- **Hazard detection and forwarding logic** to handle pipeline data hazards.
+- **Support for more instructions** (e.g., NOR, XOR, MULT).
+- **Integrate cache memory** for faster access.
 
+---
+
+## 🛠️ Tools Used
+- **Verilog HDL** for design
+- **Xilinx Vivado / ModelSim** for simulation
+- **GTKWave** for waveform viewing
+
+---
+
+## 📌 References
+- *Computer Organization and Design* – David A. Patterson, John L. Hennessy
+- MIPS ISA Documentation
